@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: nasdhn <nasdhn@student.42.fr>              +#+  +:+       +#+         #
+#    By: nas <nas@student.42.fr>                    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/12/10 14:18:55 by cgoldens          #+#    #+#              #
-#    Updated: 2026/01/13 10:07:15 by nasdhn           ###   ########.fr        #
+#    Updated: 2026/02/02 14:34:25 by nas              ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -39,7 +39,7 @@ header:
 	@echo "| |/ |/ /  __/ /_/ (__  )  __/ /   | |/ / "
 	@echo "|__/|__/\\___/_.___/____/\\___/_/    |___/  "
 	@echo "                                          "
-	@echo "BY CGOLDENS"
+	@echo "BY CGOLDENS, NASDHN, YAOBERSO"
 	@echo "$(RESET)"
 
 ${OBJDIR}%.o: $(SRCDIR)%.cpp
